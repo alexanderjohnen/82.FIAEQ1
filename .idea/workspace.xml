@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f7b7b596-1450-4499-b381-b38bac0bb7e7" name="Changes" comment="OP5 - Tag 1" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ComputerSaqtNein&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ComputerSaqtNein/82.FIAEQ1.git&quot;,
+    &quot;accountId&quot;: &quot;62720383-5705-46b9-89ac-6e679765d52f&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/OP1b/Tag006b - Abstrakte Klassen/src/template/Abstrakt.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP1b/Tag006b - Abstrakte Klassen/src/template/Krokodil.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP1b/Tag006b - Abstrakte Klassen/src/template/Leistenkrokodil.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP1b/Tag007b - Interfaces/src/Aufgaben/Aufgabe072b/PKW.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP2b/Tag023b - Lambda/src/template/Main.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP4/Tag001 - IO Streams/src/aufgabenop4001b/Streams.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP4/Tag001 - IO Streams/src/aufgabenop4001c/Streams3.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/aufgabenop5001_01/Zaubertrank.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/templateop5001_02_eigene_threads_erstellen/EigeneThreadsErstellen.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/templateop5001_03_warten_auf_threads_mit_join/WartenAufThreads.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/templateop5001_prozess_und_main_thread/Main.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3GAD2X9pUTU3c0iemzduQAgGDVq" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Abstrakt.executor": "Run",
+    "Application.Assoziationen.executor": "Run",
+    "Application.Aufgabe001.executor": "Run",
+    "Application.Aufgabe001b.executor": "Run",
+    "Application.Aufgabe002b.executor": "Run",
+    "Application.Aufgabe003b.executor": "Run",
+    "Application.Aufgabe060b.executor": "Run",
+    "Application.Aufgabe061.executor": "Run",
+    "Application.Aufgabe061b.executor": "Run",
+    "Application.Aufgabe062.executor": "Run",
+    "Application.Aufgabe070b.executor": "Run",
+    "Application.Aufgabe071b.executor": "Run",
+    "Application.Aufgabe072b.executor": "Run",
+    "Application.EigeneThreadsErstellen.executor": "Run",
+    "Application.Exceptions.executor": "Run",
+    "Application.Kaffeeautomat.executor": "Run",
+    "Application.Klassen.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.Sammlungen.executor": "Run",
+    "Application.Streams.executor": "Run",
+    "Application.Streams2.executor": "Run",
+    "Application.Streams3.executor": "Run",
+    "Application.Testing.executor": "Run",
+    "Application.TestingObjectOrientedProgramming1b.executor": "Run",
+    "Application.WartenAufThreads.executor": "Run",
+    "Application.Wiederholungen2.executor": "Run",
+    "Application.Zahlenausgabe.executor": "Run",
+    "Application.Zaubertrank.executor": "Run",
+    "Downloaded.Files.Path.Enabled": "false",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.sourceCode.JAVA",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="template" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ajohnen\82.FIAEQ1_Projekte\82.FIAEQ1\OP2a\Tag002a\src" />
+      <recent name="C:\Users\ajohnen\82.FIAEQ1_Projekte\82.FIAEQ1\OP2a\Tag002a\EntwurfsmusterStrategie" />
+      <recent name="C:\Users\ajohnen\82.FIAEQ1_Projekte\82.FIAEQ1\OP2a\Tag002a" />
+      <recent name="C:\Users\ajohnen\82.FIAEQ1_Projekte\82.FIAEQ1\OP2a\Tag002a\LaufzeitPolymorphie" />
+      <recent name="C:\Users\ajohnen\82.FIAEQ1_Projekte\82.FIAEQ1\OP1b" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="template" />
+      <recent name="Aufgaben" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.28" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.28" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f7b7b596-1450-4499-b381-b38bac0bb7e7" name="Changes" comment="" />
+      <created>1783405277490</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1783405277490</updated>
+      <workItem from="1783405278508" duration="168000" />
+      <workItem from="1783405461702" duration="82000" />
+      <workItem from="1783405562893" duration="735000" />
+      <workItem from="1783406329000" duration="5718000" />
+      <workItem from="1783491372146" duration="1133000" />
+      <workItem from="1783492538688" duration="4970000" />
+      <workItem from="1783923055869" duration="9652000" />
+      <workItem from="1784008955974" duration="18570000" />
+      <workItem from="1784095451977" duration="8941000" />
+      <workItem from="1784106243078" duration="1517000" />
+      <workItem from="1784108350994" duration="4151000" />
+      <workItem from="1784613878996" duration="6313000" />
+      <workItem from="1784621370350" duration="8145000" />
+      <workItem from="1784636895701" duration="1452000" />
+      <workItem from="1784872960785" duration="16654000" />
+      <workItem from="1784896006025" duration="895000" />
+      <workItem from="1785132421656" duration="16317000" />
+      <workItem from="1785218376164" duration="24175000" />
+      <workItem from="1785305295780" duration="6578000" />
+      <workItem from="1785393838169" duration="10838000" />
+      <workItem from="1786945681280" duration="160000" />
+      <workItem from="1786945905066" duration="614000" />
+      <workItem from="1787738666735" duration="1407000" />
+      <workItem from="1788243868097" duration="10246000" />
+      <workItem from="1789032350183" duration="3622000" />
+      <workItem from="1789453049356" duration="8554000" />
+      <workItem from="1789539618612" duration="1087000" />
+      <workItem from="1789540764410" duration="6193000" />
+      <workItem from="1789627748441" duration="7845000" />
+      <workItem from="1789718649347" duration="25000" />
+      <workItem from="1789718686070" duration="369000" />
+      <workItem from="1789719817960" duration="2572000" />
+      <workItem from="1790058319314" duration="15767000" />
+      <workItem from="1790142976835" duration="19020000" />
+      <workItem from="1790228814246" duration="16114000" />
+      <workItem from="1790675906041" duration="107000" />
+      <workItem from="1790765796202" duration="2275000" />
+      <workItem from="1791268055785" duration="664000" />
+      <workItem from="1791803042302" duration="650000" />
+      <workItem from="1793096319223" duration="605000" />
+      <workItem from="1794209469467" duration="342000" />
+      <workItem from="1794209863905" duration="9000" />
+      <workItem from="1794476430920" duration="5000" />
+      <workItem from="1795439918854" duration="63000" />
+      <workItem from="1795440008020" duration="512000" />
+      <workItem from="1795440903776" duration="1625000" />
+      <workItem from="1795590987525" duration="15433000" />
+      <workItem from="1796023884254" duration="17083000" />
+    </task>
+    <task id="LOCAL-00001" summary="Tag005">
+      <option name="closed" value="true" />
+      <created>1783950099159</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1783950099159</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Tag006">
+      <option name="closed" value="true" />
+      <created>1784038523857</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1784038523858</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Tag007">
+      <option name="closed" value="true" />
+      <created>1784123808371</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1784123808371</updated>
+    </task>
+    <task id="LOCAL-00004" summary="OP1b - Tag 005">
+      <option name="closed" value="true" />
+      <created>1784895905261</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1784895905261</updated>
+    </task>
+    <task id="LOCAL-00005" summary="OP1b - Tag 007b">
+      <option name="closed" value="true" />
+      <created>1785247965787</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1785247965787</updated>
+    </task>
+    <task id="LOCAL-00006" summary="OP1b - Tag 008b">
+      <option name="closed" value="true" />
+      <created>1785324638078</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1785324638078</updated>
+    </task>
+    <task id="LOCAL-00007" summary="OP1b - Tag 009b">
+      <option name="closed" value="true" />
+      <created>1785416238969</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1785416238969</updated>
+    </task>
+    <task id="LOCAL-00008" summary="OP2b - Tag022b">
+      <option name="closed" value="true" />
+      <created>1789480068793</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1789480068793</updated>
+    </task>
+    <task id="LOCAL-00009" summary="OP2b - Tag022b">
+      <option name="closed" value="true" />
+      <created>1789480081794</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1789480081794</updated>
+    </task>
+    <task id="LOCAL-00010" summary="OP2b - Tag028b:&#10;Ganz viel neuer Code">
+      <option name="closed" value="true" />
+      <created>1790170708453</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1790170708453</updated>
+    </task>
+    <task id="LOCAL-00011" summary="OP2b - Tag029b:&#10;Ganz viel neuer Code">
+      <option name="closed" value="true" />
+      <created>1790257552795</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1790257552795</updated>
+    </task>
+    <task id="LOCAL-00012" summary="OP4 - Aufgaben zu Streams">
+      <option name="closed" value="true" />
+      <created>1795613291084</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1795613291084</updated>
+    </task>
+    <task id="LOCAL-00013" summary="OP5 - Tag 1">
+      <option name="closed" value="true" />
+      <created>1796050005214</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1796050005214</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Tag005" />
+    <MESSAGE value="Tag006" />
+    <MESSAGE value="Tag007" />
+    <MESSAGE value="OP1b - Tag 005" />
+    <MESSAGE value="OP1b - Tag 007b" />
+    <MESSAGE value="OP1b - Tag 008b" />
+    <MESSAGE value="OP1b - Tag 009b" />
+    <MESSAGE value="OP2b - Tag022b" />
+    <MESSAGE value="OP2b - Tag028b:&#10;Ganz viel neuer Code" />
+    <MESSAGE value="OP2b - Tag029b:&#10;Ganz viel neuer Code" />
+    <MESSAGE value="OP4 - Aufgaben zu Streams" />
+    <MESSAGE value="OP5 - Tag 1" />
+    <option name="LAST_COMMIT_MESSAGE" value="OP5 - Tag 1" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/OP1b/Tag002b - Assoziationen &amp; Kompositionen/src/assoziationen/template/Auto.java</url>
+          <line>30</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
