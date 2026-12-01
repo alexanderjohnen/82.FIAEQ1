@@ -6,6 +6,7 @@
       <sourceFolder url="file://$MODULE_DIR$/OP4/Tag001 - IO Streams/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/OP5/Tag001 - Concurrency/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/OP5/Tag002 - Thread Pools/src" isTestSource="false" />
     </content>
     <orderEntry type="jdk" jdkName="openjdk-26" jdkType="JavaSDK" />
     <orderEntry type="sourceFolder" forTests="false" />

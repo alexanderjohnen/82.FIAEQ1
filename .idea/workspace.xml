@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="f7b7b596-1450-4499-b381-b38bac0bb7e7" name="Changes" comment="OP5 - Tag 1" />
+    <list default="true" id="f7b7b596-1450-4499-b381-b38bac0bb7e7" name="Changes" comment="OP5 - Tag 1">
+      <change afterPath="$PROJECT_DIR$/OP5/Tag002 - Thread Pools/src/templateop5002_01_fixed_threadpool/FixedThreadPoolDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OP5/Tag002 - Thread Pools/src/templateop5002_02_forkjoinpool/ForkJoinPoolDemo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OP5/Tag002 - Thread Pools/src/templateop5002_03_daemons/WeckerDaemons.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/82.FIAEQ1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/82.FIAEQ1.iml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -42,7 +48,10 @@
     <setting file="file://$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/aufgabenop5001_01/Zaubertrank.java" root0="SKIP_INSPECTION" />
     <setting file="file://$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/templateop5001_02_eigene_threads_erstellen/EigeneThreadsErstellen.java" root0="SKIP_INSPECTION" />
     <setting file="file://$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/templateop5001_03_warten_auf_threads_mit_join/WartenAufThreads.java" root0="SKIP_INSPECTION" />
-    <setting file="file://$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/templateop5001_prozess_und_main_thread/Main.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP5/Tag002 - Thread Pools/src/templateop5002_01_fixed_threadpool/FixedThreadPoolDemo.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP5/Tag002 - Thread Pools/src/templateop5002_01_forkjoinpool/ForkJoinPoolDemo.java" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/OP5/Tag002 - Thread Pools/src/templateop5002_01_forkjoinpool/ForkjoinpoolDemo.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/OP5/Tag002 - Thread Pools/src/templateop5002_03_daemons/WeckerDaemons.java" root0="SKIP_INSPECTION" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
@@ -69,6 +78,9 @@
     "Application.Aufgabe072b.executor": "Run",
     "Application.EigeneThreadsErstellen.executor": "Run",
     "Application.Exceptions.executor": "Run",
+    "Application.FixedThreadPoolDemo.executor": "Run",
+    "Application.ForkJoinPoolDemo.executor": "Run",
+    "Application.ForkjoinpoolDemo.executor": "Run",
     "Application.Kaffeeautomat.executor": "Run",
     "Application.Klassen.executor": "Run",
     "Application.Main.executor": "Run",
@@ -79,6 +91,7 @@
     "Application.Testing.executor": "Run",
     "Application.TestingObjectOrientedProgramming1b.executor": "Run",
     "Application.WartenAufThreads.executor": "Run",
+    "Application.WeckerDaemons.executor": "Run",
     "Application.Wiederholungen2.executor": "Run",
     "Application.Zahlenausgabe.executor": "Run",
     "Application.Zaubertrank.executor": "Run",
@@ -182,6 +195,8 @@
       <workItem from="1795440903776" duration="1625000" />
       <workItem from="1795590987525" duration="15433000" />
       <workItem from="1796023884254" duration="17083000" />
+      <workItem from="1796109254823" duration="2398000" />
+      <workItem from="1796112401873" duration="10087000" />
     </task>
     <task id="LOCAL-00001" summary="Tag005">
       <option name="closed" value="true" />
@@ -287,7 +302,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796050005214</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="OP5 - Tag 1">
+      <option name="closed" value="true" />
+      <created>1796109280302</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1796109280302</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
