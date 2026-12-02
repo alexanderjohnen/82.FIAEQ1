@@ -3,16 +3,10 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
-      <sourceFolder url="file://$MODULE_DIR$/OP3/Tag003 - Datenbankabfrage/src" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/OP3/Tag004 - Prüfung/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/OP4/Tag001 - IO Streams/src" isTestSource="false" />
-      <sourceFolder url="file://$MODULE_DIR$/resources" type="java-resource" />
-      <sourceFolder url="file://$MODULE_DIR$/OP4/Tag003 - Streams, Collections, Maps/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/OP5/Tag001 - Concurrency/src" isTestSource="false" />
     </content>
     <orderEntry type="jdk" jdkName="openjdk-26" jdkType="JavaSDK" />
     <orderEntry type="sourceFolder" forTests="false" />
-    <orderEntry type="library" name="mysql.connector.j" level="project" />
   </component>
 </module>
