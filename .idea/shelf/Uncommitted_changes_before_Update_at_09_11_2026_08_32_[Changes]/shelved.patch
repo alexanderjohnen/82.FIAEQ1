@@ -1,0 +1,17 @@
+Index: 82.FIAEQ1.iml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<module type=\"JAVA_MODULE\" version=\"4\">\r\n  <component name=\"NewModuleRootManager\" inherit-compiler-output=\"true\">\r\n    <exclude-output />\r\n    <content url=\"file://$MODULE_DIR$\">\r\n      <sourceFolder url=\"file://$MODULE_DIR$/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1b/Tag001b - Enums/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1b/Tag000b - Testing/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1b/Tag002b - Assoziationen &amp; Kompositionen/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1b/Tag003b - Vererbung/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1b/Tag006b - Abstrakte Klassen/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1b/Tag007b - Interfaces/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1b/Tag008b - SOLID/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP2b/Tag021b - Anonyme Klassen/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1a/Tag010a - Testing/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1a/Tag011a - Wiederholungen/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1a/Tag012a - Wiederholungen 2/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1a/Tag014a - Mehrdimensionale Arrays/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1a/Tag015a - Exceptions/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1a/Tag016a - Collections/src\" isTestSource=\"false\" />\r\n      <sourceFolder url=\"file://$MODULE_DIR$/OP1a/Tag017a - Klassen/src\" isTestSource=\"false\" />\r\n    </content>\r\n    <orderEntry type=\"inheritedJdk\" />\r\n    <orderEntry type=\"sourceFolder\" forTests=\"false\" />\r\n  </component>\r\n</module>
+===================================================================
+diff --git a/82.FIAEQ1.iml b/82.FIAEQ1.iml
+--- a/82.FIAEQ1.iml	(revision 8d107d0300b1b79b023385d4fea26eeb70b4168f)
++++ b/82.FIAEQ1.iml	(date 1793697196238)
+@@ -19,6 +19,8 @@
+       <sourceFolder url="file://$MODULE_DIR$/OP1a/Tag015a - Exceptions/src" isTestSource="false" />
+       <sourceFolder url="file://$MODULE_DIR$/OP1a/Tag016a - Collections/src" isTestSource="false" />
+       <sourceFolder url="file://$MODULE_DIR$/OP1a/Tag017a - Klassen/src" isTestSource="false" />
++      <sourceFolder url="file://$MODULE_DIR$/OP3/Tag001 - Wiederholung MySQL/src" isTestSource="false" />
++      <sourceFolder url="file://$MODULE_DIR$/OP3/Tag002 - Wiederholungen MySQL/src" isTestSource="false" />
+     </content>
+     <orderEntry type="inheritedJdk" />
+     <orderEntry type="sourceFolder" forTests="false" />
