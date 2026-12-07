@@ -1,4 +1,4 @@
-package aufgabeop5001_03;
+package aufgabenop5001_03;
 
 public class Kaffeeautomat
 {
