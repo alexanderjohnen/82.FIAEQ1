@@ -1,57 +1,66 @@
 package templateop5005_01_projekt;
 
 import javax.swing.*;
-import java.util.ArrayList;
+import java.awt.*;
 
 public class GUIWeihnachtsBaeckerei
 {
     private JLabel labelTitle;
     private JComboBox ofenRezeptComboBox;
-    private JButton bestaetigenButton;
-    private JButton bestaetigenButton1;
-    private JButton anpassenButton;
-    private JPanel bossPanel;
-    private JList<String> list1;
-    private JList<String> list2;
+    private JButton anlegenButton;
+    private JButton entfernenButton;
+    private JPanel contentFrame;
+    private JList<OfenWeihnachtsBaeckerei> list1;
+    private JList<RezeptWeihnachtsBaeckerei> list2;
+    private JButton bearbeitenButton;
 
-    private final ArrayList<OfenWeihnachtsBaeckerei> ofenliste = new ArrayList<>();
-    private final ArrayList<RezeptWeihnachsBaeckerei> rezeptListe = new ArrayList<>();
-    private DefaultListModel<String> listModelOefen;
-    private DefaultListModel<String> listModelRezepte;
+
+    private DefaultListModel<OfenWeihnachtsBaeckerei> listModelOefen;
+    private DefaultListModel<RezeptWeihnachtsBaeckerei> listModelRezepte;
 
     public GUIWeihnachtsBaeckerei()
     {
-        ofenRezeptComboBox.addItem(new OfenWeihnachtsBaeckerei("Neuer Ofen").getName());
-        ofenRezeptComboBox.addItem(new RezeptWeihnachsBaeckerei("Neues Rezept").getName());
+        ofenRezeptComboBox.addItem("Neuer Ofen");
+        ofenRezeptComboBox.addItem("Neues Rezept");
 
-        bestaetigenButton.addActionListener(e ->
+
+        anlegenButton.addActionListener(e ->
         {
-            int ofenNummer = ofenliste.size() + 1;
-            int rezeptNummer = rezeptListe.size() + 1;
-            String ofenName = "Ofen " + ofenNummer;
-            String rezeptName = "Rezept " + rezeptNummer;
+            OfenWeihnachtsBaeckerei.ofenHinzufuegen(ofenRezeptComboBox, listModelOefen);
 
-            if (ofenRezeptComboBox.getSelectedItem().equals("Neuer Ofen"))
+            RezeptWeihnachtsBaeckerei.rezeptHinzufuegen(ofenRezeptComboBox, listModelRezepte);
+        });
+
+        entfernenButton.addActionListener(e ->
+                {
+                    OfenWeihnachtsBaeckerei.rezeptEntfernen(list1);
+
+                    RezeptWeihnachtsBaeckerei.rezeptEntfernen(list2);
+                }
+        );
+
+        // Am Anfang deaktiviert/versteckt starten, weil noch nichts ausgewählt ist
+        bearbeitenButton.setVisible(false);
+
+        list2.addListSelectionListener(e ->
+        {
+            boolean istAusgewaehlt = list2.getSelectedValue() != null;
+            bearbeitenButton.setVisible(istAusgewaehlt);
+        });
+
+        bearbeitenButton.addActionListener(e ->
+        {
+            RezeptWeihnachtsBaeckerei ausgewaehltesRezept = list2.getSelectedValue();
+            if (ausgewaehltesRezept != null)
             {
-                OfenWeihnachtsBaeckerei neuerOfen = new OfenWeihnachtsBaeckerei(ofenName);
-                ofenliste.add(neuerOfen);
-
-                listModelOefen.addElement(ofenName);
-            }
-
-            if (ofenRezeptComboBox.getSelectedItem().equals("Neues Rezept"))
-            {
-                RezeptWeihnachsBaeckerei neuesRezept = new RezeptWeihnachsBaeckerei(rezeptName);
-                rezeptListe.add(neuesRezept);
-
-                listModelRezepte.addElement(rezeptName);
+                zeigeRezeptfenster();
             }
         });
     }
 
     public JPanel getPanel()
     {
-        return bossPanel;
+        return contentFrame;
     }
 
     private void createUIComponents()
@@ -61,5 +70,19 @@ public class GUIWeihnachtsBaeckerei
 
         this.listModelRezepte = new DefaultListModel<>();
         list2 = new JList<>(this.listModelRezepte);
+    }
+
+    public void zeigeRezeptfenster()
+    {
+
+        Window owner = SwingUtilities.getWindowAncestor(contentFrame);
+
+        DefaultListModel<RezeptWeihnachtsBaeckerei> model =
+                (DefaultListModel<RezeptWeihnachtsBaeckerei>) list2.getModel();
+        GUIRezepteWeihnachtsBaeckerei r = new GUIRezepteWeihnachtsBaeckerei(owner, model);
+
+        r.pack();
+        r.setLocationRelativeTo(contentFrame);
+        r.setVisible(true);
     }
 }

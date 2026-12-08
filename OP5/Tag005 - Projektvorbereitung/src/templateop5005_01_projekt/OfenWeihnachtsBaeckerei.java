@@ -1,21 +1,64 @@
 package templateop5005_01_projekt;
 
+import javax.swing.*;
+import java.util.ArrayList;
+
 public class OfenWeihnachtsBaeckerei
 {
     private String name;
+    private int nummer;
+    private static final ArrayList<OfenWeihnachtsBaeckerei> ofenliste = new ArrayList<>();
 
-    OfenWeihnachtsBaeckerei(String name)
+    OfenWeihnachtsBaeckerei(int nummer)
     {
-        this.name = name;
+        this.nummer = nummer;
+        this.name = "Ofen " + nummer;
     }
 
-    public String getName()
-    {
-        return name;
+    public int getNummer() {
+        return nummer;
+    }
+    public void setNummerUndName(int neueNummer) {
+        this.nummer = neueNummer;
+        this.name = "Ofen " + neueNummer;
     }
 
-    public void setName(String name)
+    @Override
+    public String toString() {
+        return name; // JList zeigt dadurch automatisch z. B. "Rezept 1" an
+    }
+
+    public static void ofenHinzufuegen(JComboBox<?> ofenRezeptBox, DefaultListModel<OfenWeihnachtsBaeckerei> ofenListModel)
     {
-        this.name = name;
+
+        if (ofenRezeptBox.getSelectedItem().equals("Neuer Ofen"))
+        {
+            int neueNummer = ofenListModel.getSize() + 1;
+            OfenWeihnachtsBaeckerei neuerOfen = new OfenWeihnachtsBaeckerei(neueNummer);
+            ofenListModel.addElement(neuerOfen);
+        }
+    }
+
+    public static void rezeptEntfernen(JList<OfenWeihnachtsBaeckerei> angelegteRezepte)
+    {
+        DefaultListModel<OfenWeihnachtsBaeckerei> listModel =
+                (DefaultListModel<OfenWeihnachtsBaeckerei>) angelegteRezepte.getModel();
+
+        int index = angelegteRezepte.getSelectedIndex();
+
+        if (index == -1)
+        {
+            return; // nichts ausgewählt
+        }
+
+        listModel.remove(index);
+
+        // Alle verbliebenen Öfen neu durchnummerieren
+        for (int i = 0; i < listModel.getSize(); i++)
+        {
+            OfenWeihnachtsBaeckerei r = listModel.getElementAt(i);
+            r.setNummerUndName(i + 1);
+            listModel.set(i, r); // stößt die Neuzeichnung in der JList an
+        }
     }
 }
