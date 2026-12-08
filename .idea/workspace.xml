@@ -1,27 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="a1e909a1-bd2c-4c14-827e-1d2152cd67c6" name="Changes" comment="OP5 - Tag 1 Setup">
-      <change afterPath="$PROJECT_DIR$/OP5/Tag003 - Synchronisieren/src/templateop5003_01_zaehler/IZaehler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag003 - Synchronisieren/src/templateop5003_01_zaehler/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag003 - Synchronisieren/src/templateop5003_02_problem_race_conditions/UnsichererZaehler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag003 - Synchronisieren/src/templateop5003_03_synchronized_add_method/SynchronisierterZaehler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag003 - Synchronisieren/src/templateop5003_04_synchronized_add_block/SynchronisierterBlockZaehler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag003 - Synchronisieren/src/templateop5003_05_reentrant_lock/ReentrantLockZaehler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag003 - Synchronisieren/src/templateop5003_06_atomic_integer/AtomicIntegerZaehler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/FensterWeihnachtsBaeckerei.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/GUIWeihnachtsBaeckerei.form" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/GUIWeihnachtsBaeckerei.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/OfenWeihnachtsBaeckerei.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/ProgrammWeihnachtsBaeckerei.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/RezeptWeihnachsBaeckerei.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/82.FIAEQ1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/82.FIAEQ1.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/aufgabeop5001_03/Kaffeeautomat.java" beforeDir="false" afterPath="$PROJECT_DIR$/OP5/Tag001 - Concurrency/src/aufgabenop5001_03/Kaffeeautomat.java" afterDir="false" />
-    </list>
+    <list default="true" id="a1e909a1-bd2c-4c14-827e-1d2152cd67c6" name="Changes" comment="OP5 - Tag 6" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -105,15 +85,15 @@
       <workItem from="1796284239306" duration="7189000" />
       <workItem from="1796370109964" duration="1162000" />
       <workItem from="1796371329255" duration="10408000" />
-      <workItem from="1796634364083" duration="7524000" />
+      <workItem from="1796634364083" duration="7581000" />
     </task>
-    <task id="LOCAL-00001" summary="Task 00001">
+    <task id="LOCAL-00001" summary="OP5 - Tag 6">
       <option name="closed" value="true" />
-      <created>1796200463515</created>
+      <created>1796642027831</created>
       <option name="number" value="00001" />
       <option name="presentableId" value="LOCAL-00001" />
       <option name="project" value="LOCAL" />
-      <updated>1796200463515</updated>
+      <updated>1796642027831</updated>
     </task>
     <task id="LOCAL-00002" summary="Task 00002">
       <option name="closed" value="true" />
@@ -195,9 +175,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796200463515</updated>
     </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="OP5 - Tag 6" />
+    <option name="LAST_COMMIT_MESSAGE" value="OP5 - Tag 6" />
   </component>
 </project>
