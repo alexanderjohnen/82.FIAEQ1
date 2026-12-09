@@ -18,11 +18,13 @@ public class OfenWeihnachtsBaeckerei
         this.name = "Ofen " + nummer;
     }
 
-    public int getNummer() {
+    public int getNummer()
+    {
         return nummer;
     }
 
-    public void setNummerUndName(int neueNummer) {
+    public void setNummerUndName(int neueNummer)
+    {
         this.nummer = neueNummer;
         this.name = "Ofen " + neueNummer;
     }
@@ -38,7 +40,8 @@ public class OfenWeihnachtsBaeckerei
     }
 
     @Override
-    public String toString() {
+    public String toString()
+    {
         return name; // JList zeigt dadurch automatisch z. B. "Rezept 1" an
     }
 
@@ -52,7 +55,10 @@ public class OfenWeihnachtsBaeckerei
             try
             {
                 List<OfenWeihnachtsBaeckerei> oefen = Datenbank.ladeOefen();
-                ofenListModel.addElement((OfenWeihnachtsBaeckerei) oefen);
+                for (OfenWeihnachtsBaeckerei ofen : oefen)
+                {
+                    ofenListModel.addElement(ofen);
+                }
             } catch (SQLException e)
             {
                 throw new RuntimeException(e);

@@ -11,7 +11,7 @@ public class Datenbank
     private static final String URL =
             "jdbc:mysql://localhost:3306/";
 
-    private static final String DATENBANK = "weihnachtsbäckerei";
+    private static final String DATENBANK = "weihnachtsbaeckerei";
 
     private static final String USER = "root";
 
@@ -20,7 +20,7 @@ public class Datenbank
     public static List<OfenWeihnachtsBaeckerei> ladeOefen() throws SQLException {
         List<OfenWeihnachtsBaeckerei> oefen = new ArrayList<>();
 
-        String sql = "SELECT * FROM Ofen";
+        String sql = "SELECT * FROM ofen";
 
         try (Connection con = DriverManager.getConnection(
                 URL, USER, PASSWORT
