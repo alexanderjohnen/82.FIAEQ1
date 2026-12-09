@@ -7,6 +7,7 @@ public class OfenWeihnachtsBaeckerei
 {
     private String name;
     private int nummer;
+    private Status status;
     private static final ArrayList<OfenWeihnachtsBaeckerei> ofenliste = new ArrayList<>();
 
     OfenWeihnachtsBaeckerei(int nummer)
@@ -22,6 +23,16 @@ public class OfenWeihnachtsBaeckerei
     public void setNummerUndName(int neueNummer) {
         this.nummer = neueNummer;
         this.name = "Ofen " + neueNummer;
+    }
+
+    public Status getStatus()
+    {
+        return status;
+    }
+
+    public void setStatus(Status status)
+    {
+        this.status = status;
     }
 
     @Override

@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="dataSourceStorageLocal" created-in="IU-262.12573.28">
+  <component name="dataSourceStorageLocal" created-in="IU-263.8311.190">
     <data-source name="@localhost" uuid="6d4df2a8-7773-41e0-a1c8-d5b5ee05775d">
       <database-info product="MySQL" version="5.5.5-10.4.32-MariaDB" jdbc-version="4.2" driver-name="MySQL Connector/J" driver-version="mysql-connector-j-9.7.0 (Revision: 0aade1f13bcc98faf7dda5c02e782481eb291f62)" dbms="MARIADB" exact-version="10.4.32" exact-driver-version="9.7">
         <extra-name-characters>$</extra-name-characters>
         <identifier-quote-string>`</identifier-quote-string>
+        <jdbc-catalog-is-schema>true</jdbc-catalog-is-schema>
       </database-info>
       <case-sensitivity plain-identifiers="lower" quoted-identifiers="lower" />
       <secret-storage>master_key</secret-storage>
@@ -14,6 +15,7 @@
           <node kind="schema">
             <name qname="benutzerverwaltung" />
             <name qname="onlineshop" />
+            <name qname="weihnachtsbaeckerei" />
           </node>
         </introspection-scope>
       </schema-mapping>

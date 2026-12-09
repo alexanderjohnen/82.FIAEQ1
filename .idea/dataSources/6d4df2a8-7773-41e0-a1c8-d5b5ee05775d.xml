@@ -1145,7 +1145,7 @@ test\\_%|schema||&apos;&apos;||UPDATE|G</Grants>
     <schema id="324" parent="1" name="benutzerverwaltung">
       <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
       <LastIntrospectionLevel>3</LastIntrospectionLevel>
-      <LastIntrospectionLocalTimestamp>2026-11-13.09:39:37</LastIntrospectionLocalTimestamp>
+      <LastIntrospectionLocalTimestamp>2026-12-09.09:33:48</LastIntrospectionLocalTimestamp>
       <CollationName>utf8mb4_general_ci</CollationName>
     </schema>
     <schema id="325" parent="1" name="information_schema">
@@ -1163,7 +1163,7 @@ test\\_%|schema||&apos;&apos;||UPDATE|G</Grants>
     <schema id="327" parent="1" name="onlineshop">
       <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
       <LastIntrospectionLevel>3</LastIntrospectionLevel>
-      <LastIntrospectionLocalTimestamp>2026-11-13.09:39:37</LastIntrospectionLocalTimestamp>
+      <LastIntrospectionLocalTimestamp>2026-12-09.09:33:48</LastIntrospectionLocalTimestamp>
       <CollationName>utf8mb4_general_ci</CollationName>
     </schema>
     <schema id="328" parent="1" name="performance_schema">
@@ -1190,317 +1190,381 @@ test\\_%|schema||&apos;&apos;||UPDATE|G</Grants>
       <LastIntrospectionLocalTimestamp>2026-11-02.10:30:12</LastIntrospectionLocalTimestamp>
       <CollationName>utf8mb4_general_ci</CollationName>
     </schema>
-    <user id="332" parent="1" name="pma">
+    <schema id="332" parent="1" name="weihnachtsbaeckerei">
+      <AutoIntrospectionLevel>3</AutoIntrospectionLevel>
+      <LastIntrospectionLevel>3</LastIntrospectionLevel>
+      <LastIntrospectionLocalTimestamp>2026-12-09.09:33:48</LastIntrospectionLocalTimestamp>
+      <CollationName>utf8mb4_general_ci</CollationName>
+    </schema>
+    <user id="333" parent="1" name="pma">
       <Host>localhost</Host>
-    </user>
-    <user id="333" parent="1" name="root">
-      <Host>127.0.0.1</Host>
     </user>
     <user id="334" parent="1" name="root">
-      <Host>::1</Host>
+      <Host>127.0.0.1</Host>
     </user>
     <user id="335" parent="1" name="root">
+      <Host>::1</Host>
+    </user>
+    <user id="336" parent="1" name="root">
       <Host>localhost</Host>
     </user>
-    <table id="336" parent="324" name="benutzer">
+    <table id="337" parent="324" name="benutzer">
       <DetailsLevel>3</DetailsLevel>
       <Engine>InnoDB</Engine>
       <CollationName>utf8mb4_general_ci</CollationName>
     </table>
-    <table id="337" parent="327" name="adresse">
+    <table id="338" parent="327" name="adresse">
       <DetailsLevel>3</DetailsLevel>
       <Engine>InnoDB</Engine>
       <CollationName>utf8mb4_general_ci</CollationName>
     </table>
-    <table id="338" parent="327" name="artikel">
+    <table id="339" parent="327" name="artikel">
       <DetailsLevel>3</DetailsLevel>
       <Engine>InnoDB</Engine>
       <CollationName>utf8mb4_general_ci</CollationName>
     </table>
-    <table id="339" parent="327" name="bestellposition">
+    <table id="340" parent="327" name="bestellposition">
       <DetailsLevel>3</DetailsLevel>
       <Engine>InnoDB</Engine>
       <CollationName>utf8mb4_general_ci</CollationName>
     </table>
-    <table id="340" parent="327" name="bestellung">
+    <table id="341" parent="327" name="bestellung">
       <DetailsLevel>3</DetailsLevel>
       <Engine>InnoDB</Engine>
       <CollationName>utf8mb4_general_ci</CollationName>
     </table>
-    <table id="341" parent="327" name="hersteller">
+    <table id="342" parent="327" name="hersteller">
       <DetailsLevel>3</DetailsLevel>
       <Engine>InnoDB</Engine>
       <CollationName>utf8mb4_general_ci</CollationName>
     </table>
-    <table id="342" parent="327" name="kunde">
+    <table id="343" parent="327" name="kunde">
       <DetailsLevel>3</DetailsLevel>
       <Engine>InnoDB</Engine>
       <CollationName>utf8mb4_general_ci</CollationName>
     </table>
-    <column id="343" parent="336" name="name">
+    <table id="344" parent="332" name="ofen">
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_general_ci</CollationName>
+    </table>
+    <table id="345" parent="332" name="rezept">
+      <DetailsLevel>3</DetailsLevel>
+      <Engine>InnoDB</Engine>
+      <CollationName>utf8mb4_general_ci</CollationName>
+    </table>
+    <column id="346" parent="337" name="name">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>varchar(100)|0s</StoredType>
     </column>
-    <column id="344" parent="336" name="passwort">
+    <column id="347" parent="337" name="passwort">
       <Position>2</Position>
       <StoredType>varbinary(255)|0s</StoredType>
     </column>
-    <column id="345" parent="336" name="vorname">
+    <column id="348" parent="337" name="vorname">
       <Position>3</Position>
       <StoredType>varchar(100)|0s</StoredType>
     </column>
-    <column id="346" parent="336" name="nachname">
+    <column id="349" parent="337" name="nachname">
       <Position>4</Position>
       <StoredType>varchar(100)|0s</StoredType>
     </column>
-    <index id="347" parent="336" name="PRIMARY">
+    <index id="350" parent="337" name="PRIMARY">
       <ColNames>name</ColNames>
       <Type>btree</Type>
       <Unique>1</Unique>
     </index>
-    <key id="348" parent="336" name="PRIMARY">
+    <key id="351" parent="337" name="PRIMARY">
       <NameSurrogate>1</NameSurrogate>
       <Primary>1</Primary>
       <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
     </key>
-    <column id="349" parent="337" name="id">
+    <column id="352" parent="338" name="id">
       <AutoIncrement>9</AutoIncrement>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="350" parent="337" name="straßeNr">
+    <column id="353" parent="338" name="straßeNr">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>varchar(100)|0s</StoredType>
     </column>
-    <column id="351" parent="337" name="plz">
+    <column id="354" parent="338" name="plz">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StoredType>char(5)|0s</StoredType>
     </column>
-    <column id="352" parent="337" name="ort">
+    <column id="355" parent="338" name="ort">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StoredType>varchar(100)|0s</StoredType>
     </column>
-    <column id="353" parent="337" name="kunde">
+    <column id="356" parent="338" name="kunde">
       <NotNull>1</NotNull>
       <Position>5</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <foreign-key id="354" parent="337" name="adresse_ibfk_1">
+    <foreign-key id="357" parent="338" name="adresse_ibfk_1">
       <ColNames>kunde</ColNames>
       <RefColNames>nummer</RefColNames>
       <RefTableName>kunde</RefTableName>
     </foreign-key>
-    <index id="355" parent="337" name="PRIMARY">
+    <index id="358" parent="338" name="PRIMARY">
       <ColNames>id</ColNames>
       <Type>btree</Type>
       <Unique>1</Unique>
     </index>
-    <index id="356" parent="337" name="kunde">
+    <index id="359" parent="338" name="kunde">
       <ColNames>kunde</ColNames>
       <Type>btree</Type>
     </index>
-    <key id="357" parent="337" name="PRIMARY">
+    <key id="360" parent="338" name="PRIMARY">
       <NameSurrogate>1</NameSurrogate>
       <Primary>1</Primary>
       <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
     </key>
-    <check id="358" parent="338" name="preis">
+    <check id="361" parent="339" name="preis">
       <ColNames>preis</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <Predicate>`preis` &gt;= 0</Predicate>
     </check>
-    <column id="359" parent="338" name="nummer">
+    <column id="362" parent="339" name="nummer">
       <AutoIncrement>11</AutoIncrement>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="360" parent="338" name="bezeichnung">
+    <column id="363" parent="339" name="bezeichnung">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>varchar(100)|0s</StoredType>
     </column>
-    <column id="361" parent="338" name="preis">
+    <column id="364" parent="339" name="preis">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StoredType>decimal(8,2 digit)|0s</StoredType>
     </column>
-    <column id="362" parent="338" name="hersteller">
+    <column id="365" parent="339" name="hersteller">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <foreign-key id="363" parent="338" name="artikel_ibfk_1">
+    <foreign-key id="366" parent="339" name="artikel_ibfk_1">
       <ColNames>hersteller</ColNames>
       <RefColNames>nummer</RefColNames>
       <RefTableName>hersteller</RefTableName>
     </foreign-key>
-    <index id="364" parent="338" name="PRIMARY">
+    <index id="367" parent="339" name="PRIMARY">
       <ColNames>nummer</ColNames>
       <Type>btree</Type>
       <Unique>1</Unique>
     </index>
-    <index id="365" parent="338" name="hersteller">
+    <index id="368" parent="339" name="hersteller">
       <ColNames>hersteller</ColNames>
       <Type>btree</Type>
     </index>
-    <key id="366" parent="338" name="PRIMARY">
+    <key id="369" parent="339" name="PRIMARY">
       <NameSurrogate>1</NameSurrogate>
       <Primary>1</Primary>
       <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
     </key>
-    <check id="367" parent="339" name="anzahl">
+    <check id="370" parent="340" name="anzahl">
       <ColNames>anzahl</ColNames>
       <NameSurrogate>1</NameSurrogate>
       <Predicate>`anzahl` &gt; 0</Predicate>
     </check>
-    <column id="368" parent="339" name="bestellung">
+    <column id="371" parent="340" name="bestellung">
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="369" parent="339" name="artikel">
+    <column id="372" parent="340" name="artikel">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="370" parent="339" name="anzahl">
+    <column id="373" parent="340" name="anzahl">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <foreign-key id="371" parent="339" name="bestellposition_ibfk_1">
+    <foreign-key id="374" parent="340" name="bestellposition_ibfk_1">
       <ColNames>bestellung</ColNames>
       <RefColNames>nummer</RefColNames>
       <RefTableName>bestellung</RefTableName>
     </foreign-key>
-    <foreign-key id="372" parent="339" name="bestellposition_ibfk_2">
+    <foreign-key id="375" parent="340" name="bestellposition_ibfk_2">
       <ColNames>artikel</ColNames>
       <RefColNames>nummer</RefColNames>
       <RefTableName>artikel</RefTableName>
     </foreign-key>
-    <index id="373" parent="339" name="PRIMARY">
+    <index id="376" parent="340" name="PRIMARY">
       <ColNames>bestellung
 artikel</ColNames>
       <Type>btree</Type>
       <Unique>1</Unique>
     </index>
-    <index id="374" parent="339" name="artikel">
+    <index id="377" parent="340" name="artikel">
       <ColNames>artikel</ColNames>
       <Type>btree</Type>
     </index>
-    <key id="375" parent="339" name="PRIMARY">
+    <key id="378" parent="340" name="PRIMARY">
       <NameSurrogate>1</NameSurrogate>
       <Primary>1</Primary>
       <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
     </key>
-    <column id="376" parent="340" name="nummer">
+    <column id="379" parent="341" name="nummer">
       <AutoIncrement>9</AutoIncrement>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="377" parent="340" name="datum">
+    <column id="380" parent="341" name="datum">
       <DefaultExpression>current_timestamp()</DefaultExpression>
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>datetime|0s</StoredType>
     </column>
-    <column id="378" parent="340" name="kunde">
+    <column id="381" parent="341" name="kunde">
       <NotNull>1</NotNull>
       <Position>3</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="379" parent="340" name="rechnungsadresse">
+    <column id="382" parent="341" name="rechnungsadresse">
       <NotNull>1</NotNull>
       <Position>4</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="380" parent="340" name="lieferadresse">
+    <column id="383" parent="341" name="lieferadresse">
       <NotNull>1</NotNull>
       <Position>5</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <foreign-key id="381" parent="340" name="bestellung_ibfk_1">
+    <foreign-key id="384" parent="341" name="bestellung_ibfk_1">
       <ColNames>kunde</ColNames>
       <RefColNames>nummer</RefColNames>
       <RefTableName>kunde</RefTableName>
     </foreign-key>
-    <foreign-key id="382" parent="340" name="bestellung_ibfk_2">
+    <foreign-key id="385" parent="341" name="bestellung_ibfk_2">
       <ColNames>rechnungsadresse</ColNames>
       <RefColNames>id</RefColNames>
       <RefTableName>adresse</RefTableName>
     </foreign-key>
-    <foreign-key id="383" parent="340" name="bestellung_ibfk_3">
+    <foreign-key id="386" parent="341" name="bestellung_ibfk_3">
       <ColNames>lieferadresse</ColNames>
       <RefColNames>id</RefColNames>
       <RefTableName>adresse</RefTableName>
     </foreign-key>
-    <index id="384" parent="340" name="PRIMARY">
+    <index id="387" parent="341" name="PRIMARY">
       <ColNames>nummer</ColNames>
       <Type>btree</Type>
       <Unique>1</Unique>
     </index>
-    <index id="385" parent="340" name="kunde">
+    <index id="388" parent="341" name="kunde">
       <ColNames>kunde</ColNames>
       <Type>btree</Type>
     </index>
-    <index id="386" parent="340" name="rechnungsadresse">
+    <index id="389" parent="341" name="rechnungsadresse">
       <ColNames>rechnungsadresse</ColNames>
       <Type>btree</Type>
     </index>
-    <index id="387" parent="340" name="lieferadresse">
+    <index id="390" parent="341" name="lieferadresse">
       <ColNames>lieferadresse</ColNames>
       <Type>btree</Type>
     </index>
-    <key id="388" parent="340" name="PRIMARY">
+    <key id="391" parent="341" name="PRIMARY">
       <NameSurrogate>1</NameSurrogate>
       <Primary>1</Primary>
       <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
     </key>
-    <column id="389" parent="341" name="nummer">
+    <column id="392" parent="342" name="nummer">
       <AutoIncrement>7</AutoIncrement>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="390" parent="341" name="name">
+    <column id="393" parent="342" name="name">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>varchar(100)|0s</StoredType>
     </column>
-    <index id="391" parent="341" name="PRIMARY">
+    <index id="394" parent="342" name="PRIMARY">
       <ColNames>nummer</ColNames>
       <Type>btree</Type>
       <Unique>1</Unique>
     </index>
-    <key id="392" parent="341" name="PRIMARY">
+    <key id="395" parent="342" name="PRIMARY">
       <NameSurrogate>1</NameSurrogate>
       <Primary>1</Primary>
       <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
     </key>
-    <column id="393" parent="342" name="nummer">
+    <column id="396" parent="343" name="nummer">
       <AutoIncrement>123131</AutoIncrement>
       <NotNull>1</NotNull>
       <Position>1</Position>
       <StoredType>int(11)|0s</StoredType>
     </column>
-    <column id="394" parent="342" name="name">
+    <column id="397" parent="343" name="name">
       <NotNull>1</NotNull>
       <Position>2</Position>
       <StoredType>varchar(100)|0s</StoredType>
     </column>
-    <index id="395" parent="342" name="PRIMARY">
+    <index id="398" parent="343" name="PRIMARY">
       <ColNames>nummer</ColNames>
       <Type>btree</Type>
       <Unique>1</Unique>
     </index>
-    <key id="396" parent="342" name="PRIMARY">
+    <key id="399" parent="343" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="400" parent="344" name="Ofennummer">
+      <AutoIncrement>5</AutoIncrement>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>int(11)|0s</StoredType>
+    </column>
+    <column id="401" parent="344" name="Ofenname">
+      <Position>2</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="402" parent="344" name="Zustand">
+      <Position>3</Position>
+      <StoredType>enum(&apos;VERFÜGBAR&apos;, &apos;BELEGT&apos;, &apos;FEHLGESCHLAGEN&apos;)|0e</StoredType>
+    </column>
+    <index id="403" parent="344" name="PRIMARY">
+      <ColNames>Ofennummer</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="404" parent="344" name="PRIMARY">
+      <NameSurrogate>1</NameSurrogate>
+      <Primary>1</Primary>
+      <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
+    </key>
+    <column id="405" parent="345" name="RezeptID">
+      <AutoIncrement>6</AutoIncrement>
+      <NotNull>1</NotNull>
+      <Position>1</Position>
+      <StoredType>int(11)|0s</StoredType>
+    </column>
+    <column id="406" parent="345" name="Rezeptname">
+      <Position>2</Position>
+      <StoredType>varchar(255)|0s</StoredType>
+    </column>
+    <column id="407" parent="345" name="Zutaten">
+      <Position>3</Position>
+      <StoredType>varchar(512)|0s</StoredType>
+    </column>
+    <index id="408" parent="345" name="PRIMARY">
+      <ColNames>RezeptID</ColNames>
+      <Type>btree</Type>
+      <Unique>1</Unique>
+    </index>
+    <key id="409" parent="345" name="PRIMARY">
       <NameSurrogate>1</NameSurrogate>
       <Primary>1</Primary>
       <UnderlyingIndexName>PRIMARY</UnderlyingIndexName>
