@@ -1,7 +1,9 @@
 package templateop5005_01_projekt;
 
 import javax.swing.*;
+import java.sql.SQLException;
 import java.util.ArrayList;
+import java.util.List;
 
 public class OfenWeihnachtsBaeckerei
 {
@@ -45,9 +47,16 @@ public class OfenWeihnachtsBaeckerei
 
         if (ofenRezeptBox.getSelectedItem().equals("Neuer Ofen"))
         {
-            int neueNummer = ofenListModel.getSize() + 1;
-            OfenWeihnachtsBaeckerei neuerOfen = new OfenWeihnachtsBaeckerei(neueNummer);
-            ofenListModel.addElement(neuerOfen);
+            // int neueNummer = ofenListModel.getSize() + 1;
+            // OfenWeihnachtsBaeckerei neuerOfen = new OfenWeihnachtsBaeckerei(neueNummer);
+            try
+            {
+                List<OfenWeihnachtsBaeckerei> oefen = Datenbank.ladeOefen();
+                ofenListModel.addElement((OfenWeihnachtsBaeckerei) oefen);
+            } catch (SQLException e)
+            {
+                throw new RuntimeException(e);
+            }
         }
     }
 

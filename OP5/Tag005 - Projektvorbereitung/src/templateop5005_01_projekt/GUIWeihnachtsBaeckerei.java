@@ -72,20 +72,6 @@ public class GUIWeihnachtsBaeckerei
             aktualisiereButtonZustand();
 
         };
-
-//        list1.addListSelectionListener(e -> {
-//            if (list1.getSelectedValue() != null) {
-//                list2.clearSelection();
-//            }
-//            aktualisiereButtonZustand();
-//        });
-//
-//        list2.addListSelectionListener(e -> {
-//            if (list2.getSelectedValue() != null) {
-//                list1.clearSelection();
-//            }
-//            aktualisiereButtonZustand();
-//        });
     }
 
     public JPanel getPanel()
