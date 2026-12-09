@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="f7b7b596-1450-4499-b381-b38bac0bb7e7" name="Changes" comment="OP5 - Tag 2">
-      <change afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/Datenbank.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/Status.java" afterDir="false" />
+    <list default="true" id="f7b7b596-1450-4499-b381-b38bac0bb7e7" name="Changes" comment="OP5 - Tag 7">
       <change beforePath="$PROJECT_DIR$/.idea/dataSources.local.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources.local.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/dataSources/6d4df2a8-7773-41e0-a1c8-d5b5ee05775d.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/6d4df2a8-7773-41e0-a1c8-d5b5ee05775d.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dataSources/data_sources_history.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/GUIWeihnachtsBaeckerei.java" beforeDir="false" afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/GUIWeihnachtsBaeckerei.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/OfenWeihnachtsBaeckerei.java" beforeDir="false" afterPath="$PROJECT_DIR$/OP5/Tag005 - Projektvorbereitung/src/templateop5005_01_projekt/OfenWeihnachtsBaeckerei.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -19,8 +17,8 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Interface" />
-        <option value="Class" />
         <option value="Enum" />
+        <option value="Class" />
       </list>
     </option>
   </component>
@@ -210,7 +208,8 @@
       <workItem from="1796109254823" duration="2398000" />
       <workItem from="1796112401873" duration="10087000" />
       <workItem from="1796714634801" duration="9731000" />
-      <workItem from="1796726780454" duration="9020000" />
+      <workItem from="1796726780454" duration="9340000" />
+      <workItem from="1796800039763" duration="6929000" />
     </task>
     <task id="LOCAL-00001" summary="Tag005">
       <option name="closed" value="true" />
@@ -324,7 +323,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796109280302</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="OP5 - Tag 7">
+      <option name="closed" value="true" />
+      <created>1796741039944</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1796741039944</updated>
+    </task>
+    <task id="LOCAL-00016" summary="OP5 - Tag 7">
+      <option name="closed" value="true" />
+      <created>1796741053844</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1796741053844</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -343,7 +358,8 @@
     <MESSAGE value="OP2b - Tag029b:&#10;Ganz viel neuer Code" />
     <MESSAGE value="OP4 - Aufgaben zu Streams" />
     <MESSAGE value="OP5 - Tag 1" />
-    <option name="LAST_COMMIT_MESSAGE" value="OP5 - Tag 1" />
+    <MESSAGE value="OP5 - Tag 7" />
+    <option name="LAST_COMMIT_MESSAGE" value="OP5 - Tag 7" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
