@@ -20,8 +20,8 @@ public class RezeptWeihnachtsBaeckerei
 
     public RezeptWeihnachtsBaeckerei(int neueNummer)
     {
-        this.nummer = nummer;
-        this.name = "Rezept " + nummer;
+        this.nummer = neueNummer;
+        this.name = "Rezept " + neueNummer;
     }
 
     public int getNummer()

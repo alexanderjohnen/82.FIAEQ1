@@ -18,6 +18,7 @@ public class OfenWeihnachtsBaeckerei
     public int getNummer() {
         return nummer;
     }
+
     public void setNummerUndName(int neueNummer) {
         this.nummer = neueNummer;
         this.name = "Ofen " + neueNummer;

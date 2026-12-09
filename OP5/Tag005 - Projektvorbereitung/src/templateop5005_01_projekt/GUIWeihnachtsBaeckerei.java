@@ -1,7 +1,9 @@
 package templateop5005_01_projekt;
 
 import javax.swing.*;
+import javax.swing.event.ListSelectionListener;
 import java.awt.*;
+import java.awt.event.ActionListener;
 
 public class GUIWeihnachtsBaeckerei
 {
@@ -23,39 +25,67 @@ public class GUIWeihnachtsBaeckerei
         ofenRezeptComboBox.addItem("Neuer Ofen");
         ofenRezeptComboBox.addItem("Neues Rezept");
 
-
-        anlegenButton.addActionListener(e ->
-        {
-            OfenWeihnachtsBaeckerei.ofenHinzufuegen(ofenRezeptComboBox, listModelOefen);
-
-            RezeptWeihnachtsBaeckerei.rezeptHinzufuegen(ofenRezeptComboBox, listModelRezepte);
-        });
-
-        entfernenButton.addActionListener(e ->
-                {
-                    OfenWeihnachtsBaeckerei.rezeptEntfernen(list1);
-
-                    RezeptWeihnachtsBaeckerei.rezeptEntfernen(list2);
-                }
-        );
-
         // Am Anfang deaktiviert/versteckt starten, weil noch nichts ausgewählt ist
         bearbeitenButton.setVisible(false);
+        entfernenButton.setVisible(false);
 
-        list2.addListSelectionListener(e ->
+        ActionListener gemeinsameAktion = e ->
         {
-            boolean istAusgewaehlt = list2.getSelectedValue() != null;
-            bearbeitenButton.setVisible(istAusgewaehlt);
-        });
+            Object quelle = e.getSource();
+
+            if (quelle == anlegenButton)
+            {
+                OfenWeihnachtsBaeckerei.ofenHinzufuegen(ofenRezeptComboBox, listModelOefen);
+                RezeptWeihnachtsBaeckerei.rezeptHinzufuegen(ofenRezeptComboBox, listModelRezepte);
+            } else if (quelle == entfernenButton)
+            {
+                OfenWeihnachtsBaeckerei.rezeptEntfernen(list1);
+                RezeptWeihnachtsBaeckerei.rezeptEntfernen(list2);
+            }
+
+            aktualisiereButtonZustand();
+        };
 
         bearbeitenButton.addActionListener(e ->
         {
             RezeptWeihnachtsBaeckerei ausgewaehltesRezept = list2.getSelectedValue();
+
             if (ausgewaehltesRezept != null)
             {
                 zeigeRezeptfenster();
             }
         });
+
+        anlegenButton.addActionListener(gemeinsameAktion);
+        entfernenButton.addActionListener(gemeinsameAktion);
+
+        ListSelectionListener gemeinsameAktionListen = e ->
+        {
+            if (e.getSource() == list1.getSelectionModel() && list1.getSelectedValue() != null)
+            {
+                list2.clearSelection();
+            } else if (e.getSource() == list2.getSelectionModel() && list2.getSelectedValue() != null)
+            {
+                list1.clearSelection();
+            }
+
+            aktualisiereButtonZustand();
+
+        };
+
+//        list1.addListSelectionListener(e -> {
+//            if (list1.getSelectedValue() != null) {
+//                list2.clearSelection();
+//            }
+//            aktualisiereButtonZustand();
+//        });
+//
+//        list2.addListSelectionListener(e -> {
+//            if (list2.getSelectedValue() != null) {
+//                list1.clearSelection();
+//            }
+//            aktualisiereButtonZustand();
+//        });
     }
 
     public JPanel getPanel()
@@ -84,5 +114,14 @@ public class GUIWeihnachtsBaeckerei
         r.pack();
         r.setLocationRelativeTo(contentFrame);
         r.setVisible(true);
+    }
+
+    private void aktualisiereButtonZustand()
+    {
+        boolean ofenAusgewaehlt = list1.getSelectedValue() != null;
+        boolean rezeptAusgewaehlt = list2.getSelectedValue() != null;
+
+        bearbeitenButton.setVisible(rezeptAusgewaehlt);
+        entfernenButton.setVisible(ofenAusgewaehlt || rezeptAusgewaehlt);
     }
 }
